@@ -1,0 +1,37 @@
+# Arquivos de resultado da simulação
+resultado_final.txt
+demonstracao_interativa.txt
+relatorio_*.txt
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Arquivos de distribuição
+dist/
+build/
+*.egg-info/ 
